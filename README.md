@@ -7,5 +7,9 @@ You can start editing the page. The page auto-updates as you edit the file.<br>
 
 # Learn More
 To learn more about Paython and AL Developement, take a look at the following resources:<br>
-https://www.w3schools.com/python/ - Learn about the basic<br>
+https://www.w3schools.com/python/ - Learn about the basic.<br>
+
+# Deploy On Vercel
+The easiest way to deploy your developed project is to use the https://www.python.org/
+
 
